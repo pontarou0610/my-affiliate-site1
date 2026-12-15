@@ -1,8 +1,6 @@
 name: Article Review Candidates
 
 on:
-  schedule:
-    - cron: '11 0 * * 1' # UTC Monday 00:11 = JST Monday 09:11
   workflow_dispatch:
     inputs:
       new_count:
